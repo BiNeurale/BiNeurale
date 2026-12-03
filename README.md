@@ -1,14 +1,25 @@
 ### Hi, I'm Emanuele — [BiNeurale](https://github.com/BiNeurale)
 
-Reverse engineer and Rust developer. I build small tools that fix real problems: signed-document
-readers, OCR, CAD and 3D tooling, debugger plugins.
-When I hit a bug in someone else's software, I isolate it, check it against the docs and against real
-Windows or macOS, and send the fix upstream in the project's own style.
+**I take software apart to see how it really works — then make it better.**
+
+Reverse engineer and Rust developer. I like the hard bugs: the silent wrong result, the crash that only
+happens on one machine, the regression nobody noticed for three releases. I chase them down to the line,
+prove them on real hardware, and send the fix upstream in the project's own style.
+
+**What I work on**
+
+- 🔍 **Reverse engineering & binary analysis** — disassembly, decompilation, debugger plugins
+- ⚙️ **Compilers & toolchains** — code generation, linkers, instruction-set specs
+- 🧮 **GPU computing & simulation** — CUDA, particle physics, numerical debugging
+- 🧊 **3D, CAD & real-time graphics** — Blender add-ons, procedural modelling, game engines
+- 📄 **Documents & imaging** — digital signatures (CAdES/PAdES), OCR, cleaning up scanned pages
+- 🖥️ **Everywhere it runs** — Linux, Windows, macOS, Android, down to ARM and MIPS boards
+
+More of these will show up here soon.
 
 ## Upstream contributions
 
-Fixes and bug reports I sent to projects I use: isolated, verified against the docs and real
-hardware, written in each project's own style. Updated automatically every day.
+Fixes and bug reports I sent to the projects I use. Updated automatically every day.
 
 <!-- contributions:start -->
 
