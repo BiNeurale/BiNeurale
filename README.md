@@ -1,5 +1,7 @@
 ### Hi, I'm Emanuele — [BiNeurale](https://github.com/BiNeurale)
 
+🇪🇺 European · 🇮🇹 Italian — I write English as a second language.
+
 **I take software apart to see how it really works — then make it better.**
 
 Reverse engineer and Rust developer. I like the hard bugs: the silent wrong result, the crash that only
