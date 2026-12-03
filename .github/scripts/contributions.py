@@ -5,13 +5,14 @@ USER = "BiNeurale"
 README = "README.md"
 # Repos not worth showing (old coursework, unrelated reports).
 EXCLUDE = {"chiragchander/MONOPOLY-project", "MetaMask/eth-phishing-detect"}
-# Reports filed outside GitHub: (project, label, url, summary).
+# Reports filed outside GitHub: (project, label, url, summary, GitHub owner used for the logo).
 EXTERNAL_REPORTS = [
     ("Wine", "59803", "https://bugs.winehq.org/show_bug.cgi?id=59803",
-     "WoW64 debugger break-in, reproducer + Windows 11 reference"),
+     "WoW64 debugger break-in, reproducer + Windows 11 reference", "wine-mirror"),
     ("Wine", "60719", "https://bugs.winehq.org/show_bug.cgi?id=60719",
-     "Schannel `DecryptMessage` ignores TLS `close_notify`"),
+     "Schannel `DecryptMessage` ignores TLS `close_notify`", "wine-mirror"),
 ]
+LOGOS_MAX = 18
 START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
 
 
@@ -47,10 +48,20 @@ def by_reach(items):
     return sorted(items, key=lambda i: (-stars(repo_of(i)), -i["number"]))
 
 
+def kstars(n):
+    return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
+
+
 def line(it):
     # A closed-completed issue means upstream fixed what we reported.
     fixed = " ✅ fixed upstream" if it["state"] == "closed" and "pull_request" not in it else ""
-    return f"- **{repo_of(it)}** [#{it['number']}]({it['html_url']}) — {it['title']}{fixed}"
+    r = repo_of(it)
+    return (f"- **[{r}](https://github.com/{r})** <sub>★ {kstars(stars(r))}</sub> · "
+            f"[#{it['number']}]({it['html_url']}) — {it['title']}{fixed}")
+
+
+def badge(label, value, color):
+    return f"![{value} {label}](https://img.shields.io/badge/{label.replace(' ', '%20')}-{value}-{color}?style=for-the-badge)"
 
 
 prs = f"is:pr author:{USER} -user:{USER}"
@@ -64,14 +75,28 @@ issues = by_reach([i for i in search(f"is:issue author:{USER} -user:{USER}")
 
 projects = pr_repos | {repo_of(i) for i in issues} | {p for p, *_ in EXTERNAL_REPORTS}
 reports = len(issues) + len(EXTERNAL_REPORTS)
-summary = (f"**{len(projects)} projects** · **{len(merged)}** merged · "
-           f"**{len(open_)}** in review · **{reports}** bug reports")
+summary = " ".join([badge("projects", len(projects), "0969da"), badge("merged", len(merged), "1a7f37"),
+                    badge("in review", len(open_), "9a6700"), badge("bug reports", reports, "6e7781")])
 
-parts = [summary, "", "**Merged**", "", *([*map(line, merged)] or ["- none yet"]), ""]
+# Logo wall: one avatar per organisation, biggest projects first.
+seen, logos = set(), []
+for it in by_reach(merged + open_ + issues):
+    r = repo_of(it)
+    if r.split("/")[0] not in seen:
+        seen.add(r.split("/")[0])
+        logos.append((r, f"https://github.com/{r}", r.split("/")[0]))
+for p, n, u, _, owner in EXTERNAL_REPORTS:
+    if owner not in seen:
+        seen.add(owner)
+        logos.append((p, u, owner))
+wall = " ".join(f'<a href="{u}" title="{t}"><img src="https://github.com/{o}.png?size=80" width="44" height="44" '
+                f'alt="{t}"></a>' for t, u, o in logos[:LOGOS_MAX])
+
+parts = [summary, "", wall, "", "### ✅ Merged", "", *([*map(line, merged)] or ["- none yet"]), ""]
 if open_:
-    parts += ["**In review**", "", *map(line, open_), ""]
-parts += ["**Bug reports**", "", *map(line, issues),
-          *(f"- **{p}** [{n}]({u}) — {s}" for p, n, u, s in EXTERNAL_REPORTS), ""]
+    parts += ["### 🔍 In review", "", *map(line, open_), ""]
+parts += ["### 🐞 Bug reports", "", *map(line, issues),
+          *(f"- **{p}** · [{n}]({u}) — {s}" for p, n, u, s, _ in EXTERNAL_REPORTS), ""]
 block = "\n".join([START, "", *parts, END])
 
 text = open(README, encoding="utf-8").read()

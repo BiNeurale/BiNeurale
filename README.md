@@ -5,6 +5,45 @@ readers, OCR, CAD and 3D tooling, debugger plugins.
 When I hit a bug in someone else's software, I isolate it, check it against the docs and against real
 Windows or macOS, and send the fix upstream in the project's own style.
 
+## Upstream contributions
+
+Fixes and bug reports I sent to projects I use: isolated, verified against the docs and real
+hardware, written in each project's own style. Updated automatically every day.
+
+<!-- contributions:start -->
+
+![16 projects](https://img.shields.io/badge/projects-16-0969da?style=for-the-badge) ![5 merged](https://img.shields.io/badge/merged-5-1a7f37?style=for-the-badge) ![6 in review](https://img.shields.io/badge/in%20review-6-9a6700?style=for-the-badge) ![6 bug reports](https://img.shields.io/badge/bug%20reports-6-6e7781?style=for-the-badge)
+
+<a href="https://github.com/godotengine/godot" title="godotengine/godot"><img src="https://github.com/godotengine.png?size=80" width="44" height="44" alt="godotengine/godot"></a> <a href="https://github.com/ArduPilot/ardupilot" title="ArduPilot/ardupilot"><img src="https://github.com/ArduPilot.png?size=80" width="44" height="44" alt="ArduPilot/ardupilot"></a> <a href="https://github.com/meta/hermes" title="meta/hermes"><img src="https://github.com/meta.png?size=80" width="44" height="44" alt="meta/hermes"></a> <a href="https://github.com/ValveSoftware/gamescope" title="ValveSoftware/gamescope"><img src="https://github.com/ValveSoftware.png?size=80" width="44" height="44" alt="ValveSoftware/gamescope"></a> <a href="https://github.com/ip7z/7zip" title="ip7z/7zip"><img src="https://github.com/ip7z.png?size=80" width="44" height="44" alt="ip7z/7zip"></a> <a href="https://github.com/gumyr/build123d" title="gumyr/build123d"><img src="https://github.com/gumyr.png?size=80" width="44" height="44" alt="gumyr/build123d"></a> <a href="https://github.com/elalish/manifold" title="elalish/manifold"><img src="https://github.com/elalish.png?size=80" width="44" height="44" alt="elalish/manifold"></a> <a href="https://github.com/gkjohnson/three-gpu-pathtracer" title="gkjohnson/three-gpu-pathtracer"><img src="https://github.com/gkjohnson.png?size=80" width="44" height="44" alt="gkjohnson/three-gpu-pathtracer"></a> <a href="https://github.com/KhronosGroup/glTF-Blender-IO" title="KhronosGroup/glTF-Blender-IO"><img src="https://github.com/KhronosGroup.png?size=80" width="44" height="44" alt="KhronosGroup/glTF-Blender-IO"></a> <a href="https://github.com/VirusTotal/yara-x" title="VirusTotal/yara-x"><img src="https://github.com/VirusTotal.png?size=80" width="44" height="44" alt="VirusTotal/yara-x"></a> <a href="https://github.com/Vector35/binaryninja-api" title="Vector35/binaryninja-api"><img src="https://github.com/Vector35.png?size=80" width="44" height="44" alt="Vector35/binaryninja-api"></a> <a href="https://github.com/riscv/riscv-opcodes" title="riscv/riscv-opcodes"><img src="https://github.com/riscv.png?size=80" width="44" height="44" alt="riscv/riscv-opcodes"></a> <a href="https://github.com/DualSPHysics/DualSPHysics" title="DualSPHysics/DualSPHysics"><img src="https://github.com/DualSPHysics.png?size=80" width="44" height="44" alt="DualSPHysics/DualSPHysics"></a> <a href="https://github.com/vul337/DecompileBench" title="vul337/DecompileBench"><img src="https://github.com/vul337.png?size=80" width="44" height="44" alt="vul337/DecompileBench"></a> <a href="https://bugs.winehq.org/show_bug.cgi?id=59803" title="Wine"><img src="https://github.com/wine-mirror.png?size=80" width="44" height="44" alt="Wine"></a>
+
+### ✅ Merged
+
+- **[gumyr/build123d](https://github.com/gumyr/build123d)** <sub>★ 4k</sub> · [#1596](https://github.com/gumyr/build123d/pull/1596) — Return every face when an offset hole splits a face
+- **[elalish/manifold](https://github.com/elalish/manifold)** <sub>★ 2.5k</sub> · [#1926](https://github.com/elalish/manifold/pull/1926) — python: don't export the statically linked manifold and TBB symbols
+- **[gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** <sub>★ 2.1k</sub> · [#957](https://github.com/gkjohnson/three-gpu-pathtracer/pull/957) — Materials: default the color to white for materials without one
+- **[riscv/riscv-opcodes](https://github.com/riscv/riscv-opcodes)** <sub>★ 896</sub> · [#448](https://github.com/riscv/riscv-opcodes/pull/448) — Fix XLEN classification of Smrnmi and odd pmpcfg CSRs
+- **[vul337/DecompileBench](https://github.com/vul337/DecompileBench)** <sub>★ 27</sub> · [#5](https://github.com/vul337/DecompileBench/pull/5) — extract_functions: fix crash on absolute seed corpus links and the -E fallback
+
+### 🔍 In review
+
+- **[godotengine/godot](https://github.com/godotengine/godot)** <sub>★ 121.4k</sub> · [#125254](https://github.com/godotengine/godot/pull/125254) — Fix clearcoat_texture description: green channel is roughness, not glossiness
+- **[ArduPilot/ardupilot](https://github.com/ArduPilot/ardupilot)** <sub>★ 16.5k</sub> · [#35357](https://github.com/ArduPilot/ardupilot/pull/35357) — AP_Scripting: clarify set_output_pwm_chan_timeout expiry in docs
+- **[meta/hermes](https://github.com/meta/hermes)** <sub>★ 11.5k</sub> · [#2366](https://github.com/meta/hermes/pull/2366) — Print a negative zero double operand as -0 in the bytecode dump
+- **[ValveSoftware/gamescope](https://github.com/ValveSoftware/gamescope)** <sub>★ 5.3k</sub> · [#2541](https://github.com/ValveSoftware/gamescope/pull/2541) — gamescopereaper, steamcompmgr: propagate the primary child's exit status
+- **[KhronosGroup/glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO)** <sub>★ 1.7k</sub> · [#2789](https://github.com/KhronosGroup/glTF-Blender-IO/pull/2789) — Export: fix KeyError 'loglevel' when export_loglevel >= 0
+- **[Vector35/warp](https://github.com/Vector35/warp)** <sub>★ 68</sub> · [#46](https://github.com/Vector35/warp/pull/46) — Fix basic block order in function GUID description
+
+### 🐞 Bug reports
+
+- **[ip7z/7zip](https://github.com/ip7z/7zip)** <sub>★ 4.7k</sub> · [#311](https://github.com/ip7z/7zip/issues/311) — Cramfs: "Data Error" on files with holes (mkfs.cramfs -z)
+- **[VirusTotal/yara-x](https://github.com/VirusTotal/yara-x)** <sub>★ 1.4k</sub> · [#894](https://github.com/VirusTotal/yara-x/issues/894) — yr scan: symlinks to files inside a scanned directory are silently skipped ✅ fixed upstream
+- **[Vector35/binaryninja-api](https://github.com/Vector35/binaryninja-api)** <sub>★ 1.4k</sub> · [#8734](https://github.com/Vector35/binaryninja-api/issues/8734) — [WARP] Blacklisted instructions (NOPs, self-moves) are still hashed into the basic block GUID
+- **[DualSPHysics/DualSPHysics](https://github.com/DualSPHysics/DualSPHysics)** <sub>★ 764</sub> · [#516](https://github.com/DualSPHysics/DualSPHysics/issues/516) — v5.4: restart (-partbegin) aborts for any case with floating bodies ("Order of boundary (fixed, moving and floating) particles is invalid")
+- **Wine** · [59803](https://bugs.winehq.org/show_bug.cgi?id=59803) — WoW64 debugger break-in, reproducer + Windows 11 reference
+- **Wine** · [60719](https://bugs.winehq.org/show_bug.cgi?id=60719) — Schannel `DecryptMessage` ignores TLS `close_notify`
+
+<!-- contributions:end -->
+
 ## Projects
 
 <table>
@@ -45,39 +84,3 @@ This repo explains the root cause and ships a fix that survives it. Fixed on 10+
 </tr>
 </table>
 
-
-## Upstream contributions
-
-Fixes and bug reports I sent to other projects. Updated automatically every day.
-
-<!-- contributions:start -->
-
-**16 projects** · **5** merged · **6** in review · **6** bug reports
-
-**Merged**
-
-- **gumyr/build123d** [#1596](https://github.com/gumyr/build123d/pull/1596) — Return every face when an offset hole splits a face
-- **elalish/manifold** [#1926](https://github.com/elalish/manifold/pull/1926) — python: don't export the statically linked manifold and TBB symbols
-- **gkjohnson/three-gpu-pathtracer** [#957](https://github.com/gkjohnson/three-gpu-pathtracer/pull/957) — Materials: default the color to white for materials without one
-- **riscv/riscv-opcodes** [#448](https://github.com/riscv/riscv-opcodes/pull/448) — Fix XLEN classification of Smrnmi and odd pmpcfg CSRs
-- **vul337/DecompileBench** [#5](https://github.com/vul337/DecompileBench/pull/5) — extract_functions: fix crash on absolute seed corpus links and the -E fallback
-
-**In review**
-
-- **godotengine/godot** [#125254](https://github.com/godotengine/godot/pull/125254) — Fix clearcoat_texture description: green channel is roughness, not glossiness
-- **ArduPilot/ardupilot** [#35357](https://github.com/ArduPilot/ardupilot/pull/35357) — AP_Scripting: clarify set_output_pwm_chan_timeout expiry in docs
-- **meta/hermes** [#2366](https://github.com/meta/hermes/pull/2366) — Print a negative zero double operand as -0 in the bytecode dump
-- **ValveSoftware/gamescope** [#2541](https://github.com/ValveSoftware/gamescope/pull/2541) — gamescopereaper, steamcompmgr: propagate the primary child's exit status
-- **KhronosGroup/glTF-Blender-IO** [#2789](https://github.com/KhronosGroup/glTF-Blender-IO/pull/2789) — Export: fix KeyError 'loglevel' when export_loglevel >= 0
-- **Vector35/warp** [#46](https://github.com/Vector35/warp/pull/46) — Fix basic block order in function GUID description
-
-**Bug reports**
-
-- **ip7z/7zip** [#311](https://github.com/ip7z/7zip/issues/311) — Cramfs: "Data Error" on files with holes (mkfs.cramfs -z)
-- **VirusTotal/yara-x** [#894](https://github.com/VirusTotal/yara-x/issues/894) — yr scan: symlinks to files inside a scanned directory are silently skipped ✅ fixed upstream
-- **Vector35/binaryninja-api** [#8734](https://github.com/Vector35/binaryninja-api/issues/8734) — [WARP] Blacklisted instructions (NOPs, self-moves) are still hashed into the basic block GUID
-- **DualSPHysics/DualSPHysics** [#516](https://github.com/DualSPHysics/DualSPHysics/issues/516) — v5.4: restart (-partbegin) aborts for any case with floating bodies ("Order of boundary (fixed, moving and floating) particles is invalid")
-- **Wine** [59803](https://bugs.winehq.org/show_bug.cgi?id=59803) — WoW64 debugger break-in, reproducer + Windows 11 reference
-- **Wine** [60719](https://bugs.winehq.org/show_bug.cgi?id=60719) — Schannel `DecryptMessage` ignores TLS `close_notify`
-
-<!-- contributions:end -->
