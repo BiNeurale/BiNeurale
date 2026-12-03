@@ -1,6 +1,6 @@
 ### Hi, I'm Emanuele — [BiNeurale](https://github.com/BiNeurale)
 
-🇪🇺 European · 🇮🇹 Italian — I write English as a second language.
+<img src="https://flagcdn.com/w40/eu.png" width="20" alt="EU flag"> European · <img src="https://flagcdn.com/w40/it.png" width="20" alt="Italian flag"> Italian — I write English as a second language.
 
 **I take software apart to see how it really works — then make it better.**
 
