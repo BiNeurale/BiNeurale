@@ -52,7 +52,7 @@ Fixes and bug reports I sent to other projects. Updated automatically every day.
 
 <!-- contributions:start -->
 
-**13 projects** · **4** merged · **6** in review · **4** bug reports
+**15 projects** · **5** merged · **5** in review · **6** bug reports
 
 **Merged**
 
@@ -60,6 +60,7 @@ Fixes and bug reports I sent to other projects. Updated automatically every day.
 - **elalish/manifold** [#1926](https://github.com/elalish/manifold/pull/1926) — python: don't export the statically linked manifold and TBB symbols
 - **gkjohnson/three-gpu-pathtracer** [#957](https://github.com/gkjohnson/three-gpu-pathtracer/pull/957) — Materials: default the color to white for materials without one
 - **riscv/riscv-opcodes** [#448](https://github.com/riscv/riscv-opcodes/pull/448) — Fix XLEN classification of Smrnmi and odd pmpcfg CSRs
+- **vul337/DecompileBench** [#5](https://github.com/vul337/DecompileBench/pull/5) — extract_functions: fix crash on absolute seed corpus links and the -E fallback
 
 **In review**
 
@@ -68,12 +69,13 @@ Fixes and bug reports I sent to other projects. Updated automatically every day.
 - **ValveSoftware/gamescope** [#2541](https://github.com/ValveSoftware/gamescope/pull/2541) — gamescopereaper, steamcompmgr: propagate the primary child's exit status
 - **KhronosGroup/glTF-Blender-IO** [#2789](https://github.com/KhronosGroup/glTF-Blender-IO/pull/2789) — Export: fix KeyError 'loglevel' when export_loglevel >= 0
 - **Vector35/warp** [#46](https://github.com/Vector35/warp/pull/46) — Fix basic block order in function GUID description
-- **vul337/DecompileBench** [#5](https://github.com/vul337/DecompileBench/pull/5) — extract_functions: fix crash on absolute seed corpus links and the -E fallback
 
 **Bug reports**
 
+- **ip7z/7zip** [#311](https://github.com/ip7z/7zip/issues/311) — Cramfs: "Data Error" on files with holes (mkfs.cramfs -z)
 - **VirusTotal/yara-x** [#894](https://github.com/VirusTotal/yara-x/issues/894) — yr scan: symlinks to files inside a scanned directory are silently skipped ✅ fixed upstream
 - **Vector35/binaryninja-api** [#8734](https://github.com/Vector35/binaryninja-api/issues/8734) — [WARP] Blacklisted instructions (NOPs, self-moves) are still hashed into the basic block GUID
+- **DualSPHysics/DualSPHysics** [#516](https://github.com/DualSPHysics/DualSPHysics/issues/516) — v5.4: restart (-partbegin) aborts for any case with floating bodies ("Order of boundary (fixed, moving and floating) particles is invalid")
 - **Wine** [59803](https://bugs.winehq.org/show_bug.cgi?id=59803) — WoW64 debugger break-in, reproducer + Windows 11 reference
 - **Wine** [60719](https://bugs.winehq.org/show_bug.cgi?id=60719) — Schannel `DecryptMessage` ignores TLS `close_notify`
 
