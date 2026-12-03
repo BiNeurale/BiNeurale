@@ -52,7 +52,7 @@ Fixes and bug reports I sent to other projects. Updated automatically every day.
 
 <!-- contributions:start -->
 
-**15 projects** · **5** merged · **5** in review · **6** bug reports
+**16 projects** · **5** merged · **6** in review · **6** bug reports
 
 **Merged**
 
@@ -66,6 +66,7 @@ Fixes and bug reports I sent to other projects. Updated automatically every day.
 
 - **godotengine/godot** [#125254](https://github.com/godotengine/godot/pull/125254) — Fix clearcoat_texture description: green channel is roughness, not glossiness
 - **ArduPilot/ardupilot** [#35357](https://github.com/ArduPilot/ardupilot/pull/35357) — AP_Scripting: clarify set_output_pwm_chan_timeout expiry in docs
+- **meta/hermes** [#2366](https://github.com/meta/hermes/pull/2366) — Print a negative zero double operand as -0 in the bytecode dump
 - **ValveSoftware/gamescope** [#2541](https://github.com/ValveSoftware/gamescope/pull/2541) — gamescopereaper, steamcompmgr: propagate the primary child's exit status
 - **KhronosGroup/glTF-Blender-IO** [#2789](https://github.com/KhronosGroup/glTF-Blender-IO/pull/2789) — Export: fix KeyError 'loglevel' when export_loglevel >= 0
 - **Vector35/warp** [#46](https://github.com/Vector35/warp/pull/46) — Fix basic block order in function GUID description
