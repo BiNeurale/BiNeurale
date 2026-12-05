@@ -39,7 +39,7 @@ Fixes and bug reports I sent to the projects I use. Updated automatically every 
 
 ### 🔍 In review
 
-- **[godotengine/godot](https://github.com/godotengine/godot)** <sub>★ 121.4k</sub> · [#125254](https://github.com/godotengine/godot/pull/125254) — Fix clearcoat_texture description: green channel is roughness, not glossiness
+- **[godotengine/godot](https://github.com/godotengine/godot)** <sub>★ 121.5k</sub> · [#125254](https://github.com/godotengine/godot/pull/125254) — Fix clearcoat_texture description: green channel is roughness, not glossiness
 - **[llvm/llvm-project](https://github.com/llvm/llvm-project)** <sub>★ 41.7k</sub> · [#248485](https://github.com/llvm/llvm-project/pull/248485) — [lld][ELF][PPC64] Treat e_flags 0 with a non-empty .opd as ABI version 1
 - **[meta/hermes](https://github.com/meta/hermes)** <sub>★ 11.5k</sub> · [#2366](https://github.com/meta/hermes/pull/2366) — Print a negative zero double operand as -0 in the bytecode dump
 - **[NVIDIA/warp](https://github.com/NVIDIA/warp)** <sub>★ 7.4k</sub> · [#2506](https://github.com/NVIDIA/warp/pull/2506) — Keep captured constants valid after nested branches [GH-2505]
