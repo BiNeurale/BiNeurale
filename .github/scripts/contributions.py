@@ -52,9 +52,28 @@ def kstars(n):
     return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
 
 
+def shipped(it):
+    """First stable release containing a merged PR, as a markdown suffix ("" if none yet)."""
+    r = repo_of(it)
+    try:
+        pr = get(f"https://api.github.com/repos/{r}/pulls/{it['number']}")
+        rels = [x for x in get(f"https://api.github.com/repos/{r}/releases?per_page=30")
+                if not x["draft"] and not x["prerelease"] and x["published_at"] > pr["merged_at"]]
+        for rel in sorted(rels, key=lambda x: x["published_at"]):
+            cmp = get(f"https://api.github.com/repos/{r}/compare/{rel['tag_name']}...{pr['merge_commit_sha']}")
+            # "behind"/"identical": the merge commit is an ancestor of the tag.
+            if cmp["status"] in ("behind", "identical"):
+                return f" · 📦 shipped in [{rel['tag_name']}]({rel['html_url']})"
+    except Exception:
+        pass
+    return ""
+
+
 def line(it):
     # A closed-completed issue means upstream fixed what we reported.
     fixed = " ✅ fixed upstream" if it["state"] == "closed" and "pull_request" not in it else ""
+    if it.get("pull_request", {}).get("merged_at"):
+        fixed = shipped(it)
     r = repo_of(it)
     return (f"- **[{r}](https://github.com/{r})** <sub>★ {kstars(stars(r))}</sub> · "
             f"[#{it['number']}]({it['html_url']}) — {it['title']}{fixed}")

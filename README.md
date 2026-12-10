@@ -31,15 +31,15 @@ Fixes and bug reports I sent to the projects I use. Updated automatically every 
 
 ### ✅ Merged
 
-- **[build123d/build123d](https://github.com/build123d/build123d)** <sub>★ 4k</sub> · [#1596](https://github.com/build123d/build123d/pull/1596) — Return every face when an offset hole splits a face
-- **[elalish/manifold](https://github.com/elalish/manifold)** <sub>★ 2.5k</sub> · [#1926](https://github.com/elalish/manifold/pull/1926) — python: don't export the statically linked manifold and TBB symbols
-- **[gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** <sub>★ 2.1k</sub> · [#957](https://github.com/gkjohnson/three-gpu-pathtracer/pull/957) — Materials: default the color to white for materials without one
+- **[build123d/build123d](https://github.com/build123d/build123d)** <sub>★ 4k</sub> · [#1596](https://github.com/build123d/build123d/pull/1596) — Return every face when an offset hole splits a face · 📦 shipped in [v0.14.0](https://github.com/build123d/build123d/releases/tag/v0.14.0)
+- **[elalish/manifold](https://github.com/elalish/manifold)** <sub>★ 2.5k</sub> · [#1926](https://github.com/elalish/manifold/pull/1926) — python: don't export the statically linked manifold and TBB symbols · 📦 shipped in [v4.0.0](https://github.com/elalish/manifold/releases/tag/v4.0.0)
+- **[gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** <sub>★ 2.1k</sub> · [#957](https://github.com/gkjohnson/three-gpu-pathtracer/pull/957) — Materials: default the color to white for materials without one · 📦 shipped in [v0.0.29](https://github.com/gkjohnson/three-gpu-pathtracer/releases/tag/v0.0.29)
 - **[riscv/riscv-opcodes](https://github.com/riscv/riscv-opcodes)** <sub>★ 898</sub> · [#448](https://github.com/riscv/riscv-opcodes/pull/448) — Fix XLEN classification of Smrnmi and odd pmpcfg CSRs
 - **[vul337/DecompileBench](https://github.com/vul337/DecompileBench)** <sub>★ 27</sub> · [#5](https://github.com/vul337/DecompileBench/pull/5) — extract_functions: fix crash on absolute seed corpus links and the -E fallback
 
 ### 🔍 In review
 
-- **[godotengine/godot](https://github.com/godotengine/godot)** <sub>★ 121.8k</sub> · [#125254](https://github.com/godotengine/godot/pull/125254) — Fix clearcoat_texture description: green channel is roughness, not glossiness
+- **[godotengine/godot](https://github.com/godotengine/godot)** <sub>★ 121.9k</sub> · [#125254](https://github.com/godotengine/godot/pull/125254) — Fix clearcoat_texture description: green channel is roughness, not glossiness
 - **[llvm/llvm-project](https://github.com/llvm/llvm-project)** <sub>★ 41.8k</sub> · [#248485](https://github.com/llvm/llvm-project/pull/248485) — [lld][ELF][PPC64] Treat e_flags 0 with a non-empty .opd as ABI version 1
 - **[meta/hermes](https://github.com/meta/hermes)** <sub>★ 11.5k</sub> · [#2366](https://github.com/meta/hermes/pull/2366) — Print a negative zero double operand as -0 in the bytecode dump
 - **[NVIDIA/warp](https://github.com/NVIDIA/warp)** <sub>★ 7.4k</sub> · [#2506](https://github.com/NVIDIA/warp/pull/2506) — Keep captured constants valid after nested branches [GH-2505]
