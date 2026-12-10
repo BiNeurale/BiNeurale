@@ -31,7 +31,7 @@ Fixes and bug reports I sent to the projects I use. Updated automatically every 
 
 ### ✅ Merged
 
-- **[build123d/build123d](https://github.com/build123d/build123d)** <sub>★ 4k</sub> · [#1596](https://github.com/build123d/build123d/pull/1596) — Return every face when an offset hole splits a face · 📦 shipped in [v0.14.0](https://github.com/build123d/build123d/releases/tag/v0.14.0)
+- **[build123d/build123d](https://github.com/build123d/build123d)** <sub>★ 4.1k</sub> · [#1596](https://github.com/build123d/build123d/pull/1596) — Return every face when an offset hole splits a face · 📦 shipped in [v0.14.0](https://github.com/build123d/build123d/releases/tag/v0.14.0)
 - **[elalish/manifold](https://github.com/elalish/manifold)** <sub>★ 2.5k</sub> · [#1926](https://github.com/elalish/manifold/pull/1926) — python: don't export the statically linked manifold and TBB symbols · 📦 shipped in [v4.0.0](https://github.com/elalish/manifold/releases/tag/v4.0.0)
 - **[gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** <sub>★ 2.1k</sub> · [#957](https://github.com/gkjohnson/three-gpu-pathtracer/pull/957) — Materials: default the color to white for materials without one · 📦 shipped in [v0.0.29](https://github.com/gkjohnson/three-gpu-pathtracer/releases/tag/v0.0.29)
 - **[riscv/riscv-opcodes](https://github.com/riscv/riscv-opcodes)** <sub>★ 898</sub> · [#448](https://github.com/riscv/riscv-opcodes/pull/448) — Fix XLEN classification of Smrnmi and odd pmpcfg CSRs
