@@ -52,7 +52,7 @@ Fixes and bug reports I sent to the projects I use. Updated automatically every 
 - **[ip7z/7zip](https://github.com/ip7z/7zip)** <sub>★ 4.8k</sub> · [#311](https://github.com/ip7z/7zip/issues/311) — Cramfs: "Data Error" on files with holes (mkfs.cramfs -z)
 - **[VirusTotal/yara-x](https://github.com/VirusTotal/yara-x)** <sub>★ 1.4k</sub> · [#894](https://github.com/VirusTotal/yara-x/issues/894) — yr scan: symlinks to files inside a scanned directory are silently skipped ✅ fixed upstream
 - **[Vector35/binaryninja-api](https://github.com/Vector35/binaryninja-api)** <sub>★ 1.4k</sub> · [#8734](https://github.com/Vector35/binaryninja-api/issues/8734) — [WARP] Blacklisted instructions (NOPs, self-moves) are still hashed into the basic block GUID
-- **[DualSPHysics/DualSPHysics](https://github.com/DualSPHysics/DualSPHysics)** <sub>★ 764</sub> · [#516](https://github.com/DualSPHysics/DualSPHysics/issues/516) — v5.4: restart (-partbegin) aborts for any case with floating bodies ("Order of boundary (fixed, moving and floating) particles is invalid")
+- **[DualSPHysics/DualSPHysics](https://github.com/DualSPHysics/DualSPHysics)** <sub>★ 763</sub> · [#516](https://github.com/DualSPHysics/DualSPHysics/issues/516) — v5.4: restart (-partbegin) aborts for any case with floating bodies ("Order of boundary (fixed, moving and floating) particles is invalid")
 - **Wine** · [59803](https://bugs.winehq.org/show_bug.cgi?id=59803) — WoW64 debugger break-in, reproducer + Windows 11 reference
 - **Wine** · [60719](https://bugs.winehq.org/show_bug.cgi?id=60719) — Schannel `DecryptMessage` ignores TLS `close_notify`
 
