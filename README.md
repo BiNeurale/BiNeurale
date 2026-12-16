@@ -39,10 +39,10 @@ Fixes and bug reports I sent to the projects I use. Updated automatically every 
 
 ### 🔍 In review
 
-- **[godotengine/godot](https://github.com/godotengine/godot)** <sub>★ 122.1k</sub> · [#125254](https://github.com/godotengine/godot/pull/125254) — Fix clearcoat_texture description: green channel is roughness, not glossiness
+- **[godotengine/godot](https://github.com/godotengine/godot)** <sub>★ 122.2k</sub> · [#125254](https://github.com/godotengine/godot/pull/125254) — Fix clearcoat_texture description: green channel is roughness, not glossiness
 - **[llvm/llvm-project](https://github.com/llvm/llvm-project)** <sub>★ 41.8k</sub> · [#248485](https://github.com/llvm/llvm-project/pull/248485) — [lld][ELF][PPC64] Treat e_flags 0 with a non-empty .opd as ABI version 1
 - **[meta/hermes](https://github.com/meta/hermes)** <sub>★ 11.5k</sub> · [#2366](https://github.com/meta/hermes/pull/2366) — Print a negative zero double operand as -0 in the bytecode dump
-- **[NVIDIA/warp](https://github.com/NVIDIA/warp)** <sub>★ 7.4k</sub> · [#2506](https://github.com/NVIDIA/warp/pull/2506) — Keep captured constants valid after nested branches [GH-2505]
+- **[NVIDIA/warp](https://github.com/NVIDIA/warp)** <sub>★ 7.5k</sub> · [#2506](https://github.com/NVIDIA/warp/pull/2506) — Keep captured constants valid after nested branches [GH-2505]
 - **[ValveSoftware/gamescope](https://github.com/ValveSoftware/gamescope)** <sub>★ 5.3k</sub> · [#2541](https://github.com/ValveSoftware/gamescope/pull/2541) — gamescopereaper, steamcompmgr: propagate the primary child's exit status
 - **[KhronosGroup/glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO)** <sub>★ 1.7k</sub> · [#2789](https://github.com/KhronosGroup/glTF-Blender-IO/pull/2789) — Export: fix KeyError 'loglevel' when export_loglevel >= 0
 - **[Vector35/warp](https://github.com/Vector35/warp)** <sub>★ 68</sub> · [#46](https://github.com/Vector35/warp/pull/46) — Fix basic block order in function GUID description
@@ -52,7 +52,7 @@ Fixes and bug reports I sent to the projects I use. Updated automatically every 
 - **[ip7z/7zip](https://github.com/ip7z/7zip)** <sub>★ 4.8k</sub> · [#311](https://github.com/ip7z/7zip/issues/311) — Cramfs: "Data Error" on files with holes (mkfs.cramfs -z)
 - **[VirusTotal/yara-x](https://github.com/VirusTotal/yara-x)** <sub>★ 1.4k</sub> · [#894](https://github.com/VirusTotal/yara-x/issues/894) — yr scan: symlinks to files inside a scanned directory are silently skipped ✅ fixed upstream
 - **[Vector35/binaryninja-api](https://github.com/Vector35/binaryninja-api)** <sub>★ 1.4k</sub> · [#8734](https://github.com/Vector35/binaryninja-api/issues/8734) — [WARP] Blacklisted instructions (NOPs, self-moves) are still hashed into the basic block GUID
-- **[DualSPHysics/DualSPHysics](https://github.com/DualSPHysics/DualSPHysics)** <sub>★ 763</sub> · [#516](https://github.com/DualSPHysics/DualSPHysics/issues/516) — v5.4: restart (-partbegin) aborts for any case with floating bodies ("Order of boundary (fixed, moving and floating) particles is invalid")
+- **[DualSPHysics/DualSPHysics](https://github.com/DualSPHysics/DualSPHysics)** <sub>★ 766</sub> · [#516](https://github.com/DualSPHysics/DualSPHysics/issues/516) — v5.4: restart (-partbegin) aborts for any case with floating bodies ("Order of boundary (fixed, moving and floating) particles is invalid")
 - **Wine** · [59803](https://bugs.winehq.org/show_bug.cgi?id=59803) — WoW64 debugger break-in, reproducer + Windows 11 reference
 - **Wine** · [60719](https://bugs.winehq.org/show_bug.cgi?id=60719) — Schannel `DecryptMessage` ignores TLS `close_notify`
 
