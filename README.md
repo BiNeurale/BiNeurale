@@ -39,8 +39,8 @@ Fixes and bug reports I sent to the projects I use. Updated automatically every 
 
 ### 🔍 In review
 
-- **[godotengine/godot](https://github.com/godotengine/godot)** <sub>★ 122.3k</sub> · [#125254](https://github.com/godotengine/godot/pull/125254) — Fix clearcoat_texture description: green channel is roughness, not glossiness
-- **[llvm/llvm-project](https://github.com/llvm/llvm-project)** <sub>★ 41.8k</sub> · [#248485](https://github.com/llvm/llvm-project/pull/248485) — [lld][ELF][PPC64] Treat e_flags 0 with a non-empty .opd as ABI version 1
+- **[godotengine/godot](https://github.com/godotengine/godot)** <sub>★ 122.4k</sub> · [#125254](https://github.com/godotengine/godot/pull/125254) — Fix clearcoat_texture description: green channel is roughness, not glossiness
+- **[llvm/llvm-project](https://github.com/llvm/llvm-project)** <sub>★ 41.9k</sub> · [#248485](https://github.com/llvm/llvm-project/pull/248485) — [lld][ELF][PPC64] Treat e_flags 0 with a non-empty .opd as ABI version 1
 - **[meta/hermes](https://github.com/meta/hermes)** <sub>★ 11.5k</sub> · [#2366](https://github.com/meta/hermes/pull/2366) — Print a negative zero double operand as -0 in the bytecode dump
 - **[NVIDIA/warp](https://github.com/NVIDIA/warp)** <sub>★ 7.5k</sub> · [#2506](https://github.com/NVIDIA/warp/pull/2506) — Keep captured constants valid after nested branches [GH-2505]
 - **[ValveSoftware/gamescope](https://github.com/ValveSoftware/gamescope)** <sub>★ 5.3k</sub> · [#2541](https://github.com/ValveSoftware/gamescope/pull/2541) — gamescopereaper, steamcompmgr: propagate the primary child's exit status
