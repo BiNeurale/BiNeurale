@@ -11,8 +11,10 @@ EXTERNAL_REPORTS = [
      "WoW64 debugger break-in, reproducer + Windows 11 reference", "wine-mirror"),
     ("Wine", "60719", "https://bugs.winehq.org/show_bug.cgi?id=60719",
      "Schannel `DecryptMessage` ignores TLS `close_notify`", "wine-mirror"),
+    ("FreeBSD", "302652", "https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=302652",
+     "libm `pow()`: errors of several hundred ulp for x close to 1 and huge y, with patch", "freebsd"),
 ]
-LOGOS_MAX = 18
+LOGOS_MAX = 20
 START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
 
 
@@ -52,15 +54,30 @@ def kstars(n):
     return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
 
 
+def landed(it):
+    """Commit that closed an unmerged PR if we authored it (projects importing PRs, e.g. Meta), else None."""
+    url = f"https://api.github.com/repos/{repo_of(it)}"
+    for e in get(f"{url}/issues/{it['number']}/events?per_page=100"):
+        if e["event"] == "closed" and e.get("commit_id"):
+            c = get(f"{url}/commits/{e['commit_id']}")
+            if (c.get("author") or {}).get("login") == USER:
+                return c["sha"]
+    return None
+
+
 def shipped(it):
     """First stable release containing a merged PR, as a markdown suffix ("" if none yet)."""
     r = repo_of(it)
     try:
-        pr = get(f"https://api.github.com/repos/{r}/pulls/{it['number']}")
+        if it.get("landed"):
+            sha, when = it["landed"], it["closed_at"]
+        else:
+            pr = get(f"https://api.github.com/repos/{r}/pulls/{it['number']}")
+            sha, when = pr["merge_commit_sha"], pr["merged_at"]
         rels = [x for x in get(f"https://api.github.com/repos/{r}/releases?per_page=30")
-                if not x["draft"] and not x["prerelease"] and x["published_at"] > pr["merged_at"]]
+                if not x["draft"] and not x["prerelease"] and x["published_at"] > when]
         for rel in sorted(rels, key=lambda x: x["published_at"]):
-            cmp = get(f"https://api.github.com/repos/{r}/compare/{rel['tag_name']}...{pr['merge_commit_sha']}")
+            cmp = get(f"https://api.github.com/repos/{r}/compare/{rel['tag_name']}...{sha}")
             # "behind"/"identical": the merge commit is an ancestor of the tag.
             if cmp["status"] in ("behind", "identical"):
                 return f" · 📦 shipped in [{rel['tag_name']}]({rel['html_url']})"
@@ -72,7 +89,7 @@ def shipped(it):
 def line(it):
     # A closed-completed issue means upstream fixed what we reported.
     fixed = " ✅ fixed upstream" if it["state"] == "closed" and "pull_request" not in it else ""
-    if it.get("pull_request", {}).get("merged_at"):
+    if it.get("landed") or it.get("pull_request", {}).get("merged_at"):
         fixed = shipped(it)
     r = repo_of(it)
     return (f"- **[{r}](https://github.com/{r})** <sub>★ {kstars(stars(r))}</sub> · "
@@ -84,7 +101,10 @@ def badge(label, value, color):
 
 
 prs = f"is:pr author:{USER} -user:{USER}"
-merged = by_reach(search(prs + " is:merged"))
+imported = search(prs + " is:closed is:unmerged")
+for i in imported:
+    i["landed"] = landed(i)
+merged = by_reach(search(prs + " is:merged") + [i for i in imported if i["landed"]])
 open_ = by_reach(search(prs + " is:open"))
 pr_repos = {repo_of(i) for i in merged + open_}
 # Issues are shown only where no PR of ours already tells the story, and never if declined.
