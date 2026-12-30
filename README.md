@@ -34,7 +34,7 @@ Fixes and bug reports I sent to the projects I use. Updated automatically every 
 - **[meta/hermes](https://github.com/meta/hermes)** <sub>★ 11.5k</sub> · [#2366](https://github.com/meta/hermes/pull/2366) — Print a negative zero double operand as -0 in the bytecode dump
 - **[build123d/build123d](https://github.com/build123d/build123d)** <sub>★ 4.4k</sub> · [#1596](https://github.com/build123d/build123d/pull/1596) — Return every face when an offset hole splits a face · 📦 shipped in [v0.14.0](https://github.com/build123d/build123d/releases/tag/v0.14.0)
 - **[elalish/manifold](https://github.com/elalish/manifold)** <sub>★ 2.6k</sub> · [#1926](https://github.com/elalish/manifold/pull/1926) — python: don't export the statically linked manifold and TBB symbols · 📦 shipped in [v4.0.0](https://github.com/elalish/manifold/releases/tag/v4.0.0)
-- **[gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** <sub>★ 2.2k</sub> · [#957](https://github.com/gkjohnson/three-gpu-pathtracer/pull/957) — Materials: default the color to white for materials without one · 📦 shipped in [v0.0.29](https://github.com/gkjohnson/three-gpu-pathtracer/releases/tag/v0.0.29)
+- **[gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** <sub>★ 2.3k</sub> · [#957](https://github.com/gkjohnson/three-gpu-pathtracer/pull/957) — Materials: default the color to white for materials without one · 📦 shipped in [v0.0.29](https://github.com/gkjohnson/three-gpu-pathtracer/releases/tag/v0.0.29)
 - **[riscv/riscv-opcodes](https://github.com/riscv/riscv-opcodes)** <sub>★ 899</sub> · [#448](https://github.com/riscv/riscv-opcodes/pull/448) — Fix XLEN classification of Smrnmi and odd pmpcfg CSRs
 - **[vul337/DecompileBench](https://github.com/vul337/DecompileBench)** <sub>★ 27</sub> · [#5](https://github.com/vul337/DecompileBench/pull/5) — extract_functions: fix crash on absolute seed corpus links and the -E fallback
 
@@ -42,7 +42,7 @@ Fixes and bug reports I sent to the projects I use. Updated automatically every 
 
 - **[godotengine/godot](https://github.com/godotengine/godot)** <sub>★ 123.2k</sub> · [#125254](https://github.com/godotengine/godot/pull/125254) — Fix clearcoat_texture description: green channel is roughness, not glossiness
 - **[llvm/llvm-project](https://github.com/llvm/llvm-project)** <sub>★ 42k</sub> · [#248485](https://github.com/llvm/llvm-project/pull/248485) — [lld][ELF][PPC64] Treat e_flags 0 with a non-empty .opd as ABI version 1
-- **[NVIDIA/warp](https://github.com/NVIDIA/warp)** <sub>★ 8.9k</sub> · [#2506](https://github.com/NVIDIA/warp/pull/2506) — Keep captured constants valid after nested branches [GH-2505]
+- **[NVIDIA/warp](https://github.com/NVIDIA/warp)** <sub>★ 9k</sub> · [#2506](https://github.com/NVIDIA/warp/pull/2506) — Keep captured constants valid after nested branches [GH-2505]
 - **[ValveSoftware/gamescope](https://github.com/ValveSoftware/gamescope)** <sub>★ 5.3k</sub> · [#2541](https://github.com/ValveSoftware/gamescope/pull/2541) — gamescopereaper, steamcompmgr: propagate the primary child's exit status
 - **[util-linux/util-linux](https://github.com/util-linux/util-linux)** <sub>★ 3.3k</sub> · [#4871](https://github.com/util-linux/util-linux/pull/4871) — fsck.cramfs: accept images with holes or a shifted root
 - **[KhronosGroup/glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO)** <sub>★ 1.7k</sub> · [#2789](https://github.com/KhronosGroup/glTF-Blender-IO/pull/2789) — Export: fix KeyError 'loglevel' when export_loglevel >= 0
@@ -52,9 +52,9 @@ Fixes and bug reports I sent to the projects I use. Updated automatically every 
 ### 🐞 Bug reports
 
 - **[ip7z/7zip](https://github.com/ip7z/7zip)** <sub>★ 4.9k</sub> · [#311](https://github.com/ip7z/7zip/issues/311) — Cramfs: "Data Error" on files with holes (mkfs.cramfs -z)
-- **[VirusTotal/yara-x](https://github.com/VirusTotal/yara-x)** <sub>★ 1.4k</sub> · [#894](https://github.com/VirusTotal/yara-x/issues/894) — yr scan: symlinks to files inside a scanned directory are silently skipped ✅ fixed upstream
+- **[VirusTotal/yara-x](https://github.com/VirusTotal/yara-x)** <sub>★ 1.5k</sub> · [#894](https://github.com/VirusTotal/yara-x/issues/894) — yr scan: symlinks to files inside a scanned directory are silently skipped ✅ fixed upstream
 - **[Vector35/binaryninja-api](https://github.com/Vector35/binaryninja-api)** <sub>★ 1.4k</sub> · [#8734](https://github.com/Vector35/binaryninja-api/issues/8734) — [WARP] Blacklisted instructions (NOPs, self-moves) are still hashed into the basic block GUID
-- **[DualSPHysics/DualSPHysics](https://github.com/DualSPHysics/DualSPHysics)** <sub>★ 776</sub> · [#516](https://github.com/DualSPHysics/DualSPHysics/issues/516) — v5.4: restart (-partbegin) aborts for any case with floating bodies ("Order of boundary (fixed, moving and floating) particles is invalid")
+- **[DualSPHysics/DualSPHysics](https://github.com/DualSPHysics/DualSPHysics)** <sub>★ 777</sub> · [#516](https://github.com/DualSPHysics/DualSPHysics/issues/516) — v5.4: restart (-partbegin) aborts for any case with floating bodies ("Order of boundary (fixed, moving and floating) particles is invalid")
 - **Wine** · [59803](https://bugs.winehq.org/show_bug.cgi?id=59803) — WoW64 debugger break-in, reproducer + Windows 11 reference
 - **Wine** · [60719](https://bugs.winehq.org/show_bug.cgi?id=60719) — Schannel `DecryptMessage` ignores TLS `close_notify`
 - **FreeBSD** · [302652](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=302652) — libm `pow()`: errors of several hundred ulp for x close to 1 and huge y, with patch
