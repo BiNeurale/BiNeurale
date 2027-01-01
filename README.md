@@ -40,8 +40,8 @@ Fixes and bug reports I sent to the projects I use. Updated automatically every 
 
 ### 🔍 In review
 
-- **[godotengine/godot](https://github.com/godotengine/godot)** <sub>★ 123.3k</sub> · [#125254](https://github.com/godotengine/godot/pull/125254) — Fix clearcoat_texture description: green channel is roughness, not glossiness
-- **[llvm/llvm-project](https://github.com/llvm/llvm-project)** <sub>★ 42k</sub> · [#248485](https://github.com/llvm/llvm-project/pull/248485) — [lld][ELF][PPC64] Treat e_flags 0 with a non-empty .opd as ABI version 1
+- **[godotengine/godot](https://github.com/godotengine/godot)** <sub>★ 123.4k</sub> · [#125254](https://github.com/godotengine/godot/pull/125254) — Fix clearcoat_texture description: green channel is roughness, not glossiness
+- **[llvm/llvm-project](https://github.com/llvm/llvm-project)** <sub>★ 42.1k</sub> · [#248485](https://github.com/llvm/llvm-project/pull/248485) — [lld][ELF][PPC64] Treat e_flags 0 with a non-empty .opd as ABI version 1
 - **[NVIDIA/warp](https://github.com/NVIDIA/warp)** <sub>★ 9k</sub> · [#2506](https://github.com/NVIDIA/warp/pull/2506) — Keep captured constants valid after nested branches [GH-2505]
 - **[ValveSoftware/gamescope](https://github.com/ValveSoftware/gamescope)** <sub>★ 5.3k</sub> · [#2541](https://github.com/ValveSoftware/gamescope/pull/2541) — gamescopereaper, steamcompmgr: propagate the primary child's exit status
 - **[util-linux/util-linux](https://github.com/util-linux/util-linux)** <sub>★ 3.3k</sub> · [#4871](https://github.com/util-linux/util-linux/pull/4871) — fsck.cramfs: accept images with holes or a shifted root
